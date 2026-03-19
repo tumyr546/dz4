@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Звіт про відеоконференції</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f6f9;
+            color: #333;
+        }
+
+        header {
+            background: #4a90e2;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        section {
+            background: white;
+            margin: 15px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #4a90e2;
+        }
+
+        ul {
+            padding-left: 0;
+            list-style: none;
+        }
+
+        li {
+            padding: 5px 0;
+        }
+
+        .question {
+            cursor: pointer;
+            padding: 10px;
+            background: #e3ecff;
+            margin-top: 10px;
+            border-radius: 6px;
+        }
+
+        .answer {
+            display: none;
+            padding: 10px;
+            background: #f0f4ff;
+            border-radius: 6px;
+            margin-top: 5px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #ddd;
+        }
+
+        @media (max-width: 600px) {
+            section {
+                margin: 10px;
+                padding: 15px;
+            }
+
+            h1 {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Звіт про сервіси відеоконференцій</h1>
+    </header>
+
+    <section>
+        <h2>1. Сервіси відеоконференцій</h2>
+        <ul>
+            <li>Zoom</li>
+            <li>Google Meet</li>
+            <li>Microsoft Teams</li>
+            <li>Skype</li>
+            <li>Cisco Webex</li>
+            <li>Discord</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>2. Безкоштовні сервіси</h2>
+        <ul>
+            <li>Zoom (з обмеженням часу)</li>
+            <li>Google Meet</li>
+            <li>Skype</li>
+            <li>Discord</li>
+            <li>Microsoft Teams</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>3. Можливості</h2>
+        <ul>
+            <li>Відео та аудіо зв’язок</li>
+            <li>Демонстрація екрану</li>
+            <li>Чат</li>
+            <li>Запис зустрічей</li>
+            <li>Обмін файлами</li>
+            <li>Групові зустрічі</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>4. Використаний сервіс</h2>
+        <p>Zoom</p>
+    </section>
+
+    <section>
+        <h2>5. Сервіс від Google</h2>
+        <p>Google Meet</p>
+    </section>
+
+    <section>
+        <h2>6. Тест (натисни на питання)</h2>
+
+        <div class="question" onclick="toggle(this)">1. Група з'єднаних між собою комп'ютерів</div>
+        <div class="answer">Відповідь: а</div>
+
+        <div class="question" onclick="toggle(this)">2. В мережі інтернет можна</div>
+        <div class="answer">Відповідь: а, в</div>
+
+        <div class="question" onclick="toggle(this)">3. Всесвітня комп'ютерна мережа</div>
+        <div class="answer">Відповідь: а</div>
+
+        <div class="question" onclick="toggle(this)">4. Локальна мережа</div>
+        <div class="answer">Відповідь: а</div>
+
+        <div class="question" onclick="toggle(this)">5. Глобальна мережа</div>
+        <div class="answer">Відповідь: в</div>
+
+        <div class="question" onclick="toggle(this)">6. Група з'єднаних між собою комп'ютерів</div>
+        <div class="answer">Відповідь: а</div>
+
+        <div class="question" onclick="toggle(this)">7. До мережі можна підключити</div>
+        <div class="answer">Відповідь: б, г</div>
+
+        <div class="question" onclick="toggle(this)">8. Засоби для обміну листами</div>
+        <div class="answer">Відповідь: б</div>
+
+        <div class="question" onclick="toggle(this)">9. Робота електронної пошти</div>
+        <div class="answer">Відповідь: б</div>
+
+        <div class="question" onclick="toggle(this)">10. Поле для адреси</div>
+        <div class="answer">Відповідь: в</div>
+
+        <div class="question" onclick="toggle(this)">11. Всесвітня павутина</div>
+        <div class="answer">Відповідь: б</div>
+
+        <div class="question" onclick="toggle(this)">12. Інтернет речей</div>
+        <div class="answer">Відповідь: в</div>
+
+    </section>
+
+    <section>
+        <h2>7. Висновок</h2>
+        <p>
+            Відеоконференції допомагають людям спілкуватися на відстані та працювати разом.
+        </p>
+    </section>
+
+    <footer>
+        <p>Учнівська робота</p>
+    </footer>
+
+    <script>
+        function toggle(el) {
+            let answer = el.nextElementSibling;
+            answer.style.display = answer.style.display === 'block' ? 'none' : 'block';
+        }
+    </script>
+
+</body>
+
+</html>
